@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>NexDown - Free YouTube Video Downloader | Download YouTube Videos, MP4, MP3</title>
+    <meta name="description"
+        content="Free YouTube video downloader tool. Download YouTube videos in HD, MP4, convert to MP3, extract audio and grab thumbnails. Fast, secure, no registration required. Best online YouTube downloader 2026.">
+    <meta name="keywords"
+        content="youtube downloader, download youtube videos, youtube to mp4, youtube to mp3, video downloader, free youtube downloader, online video downloader, youtube converter, save youtube videos, youtube audio downloader, youtube thumbnail downloader, download youtube, yt downloader, youtube mp4 download, youtube mp3 converter">
+    <meta name="author" content="NexDown Global Ltd">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="rating" content="General">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nexdown.com/">
+    <meta property="og:title" content="NexDown - Free YouTube Video Downloader">
+    <meta property="og:description"
+        content="Download YouTube videos in HD, convert to MP3, extract audio and thumbnails. Fast, free, and secure.">
+    <meta property="og:image" content="https://nexdown.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://nexdown.com/">
+    <meta property="twitter:title" content="NexDown - Free YouTube Video Downloader">
+    <meta property="twitter:description"
+        content="Download YouTube videos in HD, convert to MP3, extract audio and thumbnails.">
+    <meta property="twitter:image" content="https://nexdown.com/og-image.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://nexdown.com/">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "NexDown YouTube Downloader",
+      "description": "Free online YouTube video downloader. Download videos in MP4, convert to MP3, extract thumbnails.",
+      "url": "https://nexdown.com",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "15420"
+      }
+    }
+    </script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">NEXDOWN</a>
+
+            <div class="nav-links">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/thumbnails" class="nav-link">Thumbnails</a>
+                <a href="/features" class="nav-link">Features</a>
+                <a href="#" class="nav-link">Pricing</a>
+            </div>
+
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <a href="/thumbnails" class="btn-nav" style="background: var(--primary); color: white;">Thumbnails</a>
+                <div class="menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="hero">
+        <div class="container">
+            <h1>Download YouTube Videos <br> <span style="color: var(--primary)">Fast, Free & Secure</span></h1>
+            <p>Best free YouTube video downloader online. Download YouTube videos in HD MP4, convert YouTube to MP3
+                audio, extract high-quality thumbnails. No registration required. Unlimited downloads.</p>
+
+            <section class="downloader-card" aria-label="YouTube Video Download Tool">
+                <div class="input-group">
+                    <input type="text" id="video-url"
+                        placeholder="Paste YouTube video URL here... (youtube.com/watch?v=...)" autocomplete="off"
+                        aria-label="YouTube video URL">
+                    <button class="btn-main" onclick="analyzeVideo()" aria-label="Download YouTube Video">
+                        <span id="btn-text">Download Video</span>
+                        <div class="loader" id="loader"></div>
+                    </button>
+                </div>
+
+                <div id="results" class="result-section">
+                    <!-- Download options will appear here -->
+                </div>
+            </section>
+
+            <!-- SEO Content Section -->
+            <section
+                style="margin-top: 4rem; text-align: left; max-width: 800px; margin-left: auto; margin-right: auto;">
+                <h2 style="font-size: 1.8rem; margin-bottom: 1rem;">How to Download YouTube Videos</h2>
+                <ol style="color: var(--text-muted); line-height: 2; margin-left: 1.5rem;">
+                    <li>Copy the YouTube video URL from your browser</li>
+                    <li>Paste the URL into the input field above</li>
+                    <li>Click "Download Video" to analyze the video</li>
+                    <li>Choose your preferred quality (HD, 1080p, 720p, 480p, or MP3 audio)</li>
+                    <li>Download starts automatically to your device</li>
+                </ol>
+
+                <h2 style="font-size: 1.8rem; margin-top: 2.5rem; margin-bottom: 1rem;">Why Choose NexDown YouTube
+                    Downloader?</h2>
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                    <div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">✓ Multiple Formats</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Download videos in MP4, or convert
+                            YouTube to MP3 audio format instantly.</p>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">✓ HD Quality</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Get the best available quality - from
+                            144p to Full HD 1080p.</p>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">✓ 100% Free</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">No registration, no fees, no limits.
+                            Download unlimited YouTube videos.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="/" class="logo">NEXDOWN</a>
+                    <p style="margin-top: 1.5rem; line-height: 1.7;">The world's fastest and most reliable YouTube video
+                        downloader. Download YouTube videos, extract audio, and grab thumbnails in seconds. Free, fast,
+                        and secure video downloading for everyone.</p>
+                    <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                        <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link"
+                            aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener" class="social-link"
+                            aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" class="social-link"
+                            aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="/">Video Downloader</a></li>
+                        <li><a href="/">Audio Extractor</a></li>
+                        <li><a href="/thumbnails">Thumbnail Downloader</a></li>
+                        <li><a href="/features">All Features</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">How to Download</a></li>
+                        <li><a href="#">Video Formats</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 NexDown Global Ltd. All rights reserved. YouTube video downloader, audio converter,
+                    thumbnail extractor.</p>
+                <div style="display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;">
+                    <a href="#" class="nav-link" style="font-size: 0.8rem;">Sitemap</a>
+                    <a href="#" class="nav-link" style="font-size: 0.8rem;">DMCA</a>
+                    <a href="#" class="nav-link" style="font-size: 0.8rem;">Disclaimer</a>
+                </div>
+            </div>
+
+            <!-- SEO Keywords Section (Hidden) -->
+            <div
+                style="font-size: 0.7rem; color: var(--text-muted); margin-top: 2rem; text-align: center; opacity: 0.5; line-height: 1.8;">
+                <p>Tags: youtube downloader, download youtube videos, youtube to mp4, youtube to mp3, video downloader,
+                    free youtube downloader, online video downloader, youtube thumbnail downloader, youtube audio
+                    extractor, convert youtube to mp3, download youtube thumbnail, youtube video converter, save youtube
+                    videos, youtube downloader online, fast video downloader</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Download Progress Modal -->
+    <div id="progress-modal" class="modal">
+        <div class="modal-content">
+            <div id="turbo-badge"
+                style="display: none; background: linear-gradient(to right, #f43f5e, #6366f1); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.7rem; font-weight: 800; margin-bottom: 1rem; letter-spacing: 1px;">
+                TURBO MODE ACTIVE</div>
+            <h3 id="progress-title">Preparing your file...</h3>
+            <div class="progress-bar-container">
+                <div id="progress-indicator" class="progress-indicator" style="width: 0%"></div>
+            </div>
+            <div class="progress-stats">
+                <span id="progress-percent">0%</span>
+                <span id="progress-bytes">0 MB / 0 MB</span>
+            </div>
+            <p id="progress-message">Please don't close this tab while we process your request.</p>
+            <button id="cancel-download" class="btn-nav"
+                style="background: var(--accent); margin-top: 1.5rem; width: 100%;" onclick="abortDownload()">Cancel
+                Download</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

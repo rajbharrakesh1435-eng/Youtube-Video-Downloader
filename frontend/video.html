@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexStream | Video Title</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .video-layout {
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .player-wrapper {
+            width: 100%;
+            aspect-ratio: 16/9;
+            background: #000;
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+
+        .player-wrapper iframe {
+            width: 100%;
+            height: 100%;
+        }
+
+        .video-meta-box {
+            margin-top: 1.5rem;
+        }
+
+        .video-title-large {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .channel-info-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .channel-main {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .channel-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--primary);
+        }
+
+        .description-box {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            margin-top: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .sidebar-title {
+            font-size: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (max-width: 1024px) {
+            .video-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">NexStream</a>
+
+            <div class="nav-actions">
+                <button class="btn-icon" onclick="toggleTheme()" id="theme-icon">☀️</button>
+                <a href="index.html" class="btn btn-icon">Go Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="video-layout">
+            <!-- Primary Content -->
+            <section>
+                <div class="player-wrapper">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                </div>
+
+                <div class="video-meta-box">
+                    <h1 class="video-title-large">Building a SaaS with Vanilla JavaScript and CSS</h1>
+
+                    <div class="channel-info-box">
+                        <div class="channel-main">
+                            <div class="channel-avatar"></div>
+                            <div>
+                                <h4 style="font-weight: 700;">CodeCraft</h4>
+                                <p style="color: var(--text-muted); font-size: 0.85rem;">2.4M subscribers</p>
+                            </div>
+                            <button class="btn btn-primary" style="margin-left: 1.5rem;">Subscribe</button>
+                        </div>
+                        <div style="display: flex; gap: 0.5rem;">
+                            <button class="btn btn-icon" onclick="shareVideo()">Share</button>
+                            <button class="btn btn-icon">Download</button>
+                        </div>
+                    </div>
+
+                    <div class="description-box">
+                        <p style="font-weight: 700; margin-bottom: 0.5rem;">120K views • Oct 24, 2026</p>
+                        <p>In this video, we dive deep into the world of vanilla web development. Learn how to build a
+                            scalable SaaS product without the overhead of heavy frameworks like React or Tailwind.</p>
+                        <p style="margin-top: 1rem; color: var(--primary); cursor: pointer; font-weight: 600;">Show more
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sidebar -->
+            <aside>
+                <h3 class="sidebar-title">Related Videos</h3>
+                <div id="relatedGrid" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <!-- Related videos injected by script.js -->
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--border); margin-top: 4rem;">
+        <div class="container">
+            &copy; 2026 NexStream Global Inc.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
